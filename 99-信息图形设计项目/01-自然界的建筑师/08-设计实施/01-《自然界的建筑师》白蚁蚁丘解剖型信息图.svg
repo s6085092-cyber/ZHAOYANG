@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2600" viewBox="0 0 1800 2600">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#F4F0E5"/><stop offset="1" stop-color="#E9E3D4"/></linearGradient>
+ <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#C49A6C"/><stop offset="1" stop-color="#8D6546"/></linearGradient>
+ <linearGradient id="core" x2="0" y2="1"><stop stop-color="#E8D3A9"/><stop offset="1" stop-color="#B98E61"/></linearGradient>
+ <pattern id="soil" width="28" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="2" fill="#72533D" opacity=".35"/><circle cx="19" cy="16" r="1.7" fill="#72533D" opacity=".3"/></pattern>
+ <pattern id="porous" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="7" cy="8" r="3.2" fill="#F3E7CF"/><circle cx="19" cy="18" r="2.2" fill="#F3E7CF"/></pattern>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#397B72"/></marker>
+ <marker id="arrowNight" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#557B9B"/></marker>
+ <style>
+ text{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;fill:#26352F}
+ .eyebrow{font-size:22px;letter-spacing:5px;font-weight:700;fill:#6D786C}
+ .h1{font-size:82px;font-weight:900;letter-spacing:2px}
+ .sub{font-size:30px;fill:#647168}
+ .section{font-size:31px;font-weight:800}
+ .label{font-size:23px;font-weight:700}
+ .body{font-size:19px;fill:#536057}
+ .small{font-size:16px;fill:#6C756D}
+ .num{font-size:42px;font-weight:900;fill:#9B6946}
+ .rule{stroke:#B9B4A6;stroke-width:2}
+ .call{stroke:#52665C;stroke-width:2.5;fill:none}
+ .dot{fill:#F4F0E5;stroke:#52665C;stroke-width:3}
+ </style>
+</defs>
+<rect width="1800" height="2600" fill="url(#bg)"/>
+<path d="M90 78H1710" class="rule"/>
+<text x="100" y="130" class="eyebrow">NATURE'S ARCHITECTS / ANATOMY STUDY 01</text>
+<text x="95" y="235" class="h1">自然界的建筑师</text>
+<text x="100" y="295" class="sub">一座白蚁丘，如何成为会呼吸的建筑？</text>
+<rect x="100" y="335" width="1600" height="4" fill="#9A7654"/>
+<text x="100" y="395" class="eyebrow">主案例 / ODONTOTERMES OBESUS</text>
+<text x="100" y="445" class="body">从外部形态、内部通道到墙体微孔，拆解一套由土壤与群体行为构成的通风系统。</text>
+
+<!-- anatomy main -->
+<rect x="95" y="490" width="1610" height="1110" rx="26" fill="#F8F5EC" stroke="#D2C9B8" stroke-width="2"/>
+<text x="135" y="555" class="section">01 / 蚁丘解剖图</text>
+<text x="135" y="590" class="small">概念性剖面重绘｜依据文献结构关系绘制，非比例复原</text>
+<!-- ground -->
+<path d="M140 1190 Q400 1160 650 1195 T1160 1188 T1660 1190 L1660 1530 L140 1530Z" fill="#D7C4A4"/>
+<path d="M140 1190 Q400 1160 650 1195 T1160 1188 T1660 1190 L1660 1530 L140 1530Z" fill="url(#soil)" opacity=".8"/>
+<path d="M140 1190 Q400 1160 650 1195 T1160 1188 T1660 1190" stroke="#80674F" stroke-width="5" fill="none"/>
+<!-- mound outer shell -->
+<path d="M650 1190 C660 1010 625 850 725 690 C800 560 930 545 1000 610 C1110 710 1120 890 1170 1190Z" fill="url(#earth)" stroke="#79583E" stroke-width="7"/>
+<path d="M650 1190 C660 1010 625 850 725 690 C800 560 930 545 1000 610 C1110 710 1120 890 1170 1190Z" fill="url(#porous)" opacity=".65"/>
+<!-- core -->
+<path d="M770 1190 C780 1010 750 865 810 730 C850 650 925 635 965 690 C1025 780 1030 980 1050 1190Z" fill="url(#core)" stroke="#8E6A49" stroke-width="5"/>
+<path d="M770 1190 C780 1010 750 865 810 730 C850 650 925 635 965 690 C1025 780 1030 980 1050 1190Z" fill="url(#soil)" opacity=".35"/>
+<!-- central chimney -->
+<path d="M890 1190 C900 1000 880 810 900 650 C910 575 930 555 945 640 C960 820 945 1000 960 1190Z" fill="#F4E8D0" stroke="#765B42" stroke-width="5"/>
+<path d="M922 1190 C930 1000 918 820 930 650" stroke="#B58B5D" stroke-width="12" fill="none"/>
+<!-- surface flutes -->
+<path d="M690 1180 C690 1030 680 900 745 780 M730 1180 C720 1010 720 890 775 755 M1120 1180 C1100 1010 1090 900 1045 775 M1160 1180 C1140 1030 1125 910 1080 810" fill="none" stroke="#F0D9B6" stroke-width="18" opacity=".9"/>
+<path d="M690 1180 C690 1030 680 900 745 780 M730 1180 C720 1010 720 890 775 755 M1120 1180 C1100 1010 1090 900 1045 775 M1160 1180 C1140 1030 1125 910 1080 810" fill="none" stroke="#805D40" stroke-width="2.5"/>
+<!-- underground chambers schematic -->
+<path d="M770 1195 C730 1250 680 1290 600 1320 M1040 1195 C1090 1240 1150 1280 1240 1320" stroke="#8A684B" stroke-width="24" fill="none" stroke-linecap="round"/>
+<g fill="#B98E61" stroke="#79583E" stroke-width="4">
+<ellipse cx="560" cy="1340" rx="82" ry="45"/><ellipse cx="680" cy="1410" rx="65" ry="38"/><ellipse cx="1280" cy="1340" rx="85" ry="45"/><ellipse cx="1165" cy="1420" rx="68" ry="38"/>
+</g>
+<g fill="#F2E6CF"><circle cx="560" cy="1340" r="18"/><circle cx="1280" cy="1340" r="18"/><circle cx="680" cy="1410" r="13"/><circle cx="1165" cy="1420" r="13"/></g>
+<!-- airflow arrows day -->
+<path d="M710 1100 C700 980 720 870 770 790" stroke="#397B72" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+<path d="M1120 780 C1070 900 1080 1030 1100 1120" stroke="#397B72" stroke-width="8" fill="none" marker-end="url(#arrow)"/>
+<path d="M930 1130 C930 980 935 820 935 700" stroke="#557B9B" stroke-width="8" fill="none" marker-end="url(#arrowNight)" opacity=".0"/>
+<!-- labels left -->
+<path d="M600 720 L430 660 L230 660" class="call"/><circle cx="600" cy="720" r="7" class="dot"/>
+<text x="230" y="635" class="label">多孔外围墙体</text><text x="230" y="675" class="body">孔隙参与气体交换</text>
+<path d="M780 890 L490 890 L250 890" class="call"/><circle cx="780" cy="890" r="7" class="dot"/>
+<text x="230" y="855" class="label">表面导管 / 肋状通道</text><text x="230" y="895" class="body">沿外壁分布的通道网络</text>
+<path d="M630 1330 L420 1370 L230 1370" class="call"/><circle cx="630" cy="1330" r="7" class="dot"/>
+<text x="230" y="1335" class="label">地下巢区连接</text><text x="230" y="1375" class="body">示意连接关系，不代表完整巢室布局</text>
+<!-- labels right -->
+<path d="M930 700 L1250 650 L1450 650" class="call"/><circle cx="930" cy="700" r="7" class="dot"/>
+<text x="1260" y="620" class="label">中央烟囱</text><text x="1260" y="660" class="body">与表面导管共同参与通风</text>
+<path d="M1000 980 L1260 980 L1460 980" class="call"/><circle cx="1000" cy="980" r="7" class="dot"/>
+<text x="1260" y="945" class="label">致密核心</text><text x="1260" y="985" class="body">与外围多孔结构形成分层</text>
+<path d="M1280 1340 L1400 1390 L1580 1390" class="call"/><circle cx="1280" cy="1340" r="7" class="dot"/>
+<text x="1390" y="1355" class="label">地下空间</text><text x="1390" y="1395" class="body">功能位置依物种证据标注</text>
+<rect x="135" y="1480" width="1530" height="75" rx="14" fill="#EAE2D2"/>
+<text x="165" y="1527" class="small">图例：棕色＝土体与墙层　米色＝内部空腔　绿色箭头＝通风机制示意　虚化/概括区域＝结构关系简化</text>
+
+<!-- microstructure -->
+<text x="100" y="1680" class="section">02 / 墙体的微观结构</text>
+<text x="100" y="1720" class="body">同一座蚁丘，从厘米级墙层到微米级孔隙，呈现不同尺度的材料组织。</text>
+<g>
+ <rect x="100" y="1760" width="500" height="300" rx="22" fill="#F8F5EC" stroke="#D2C9B8" stroke-width="2"/>
+ <text x="135" y="1815" class="label">核心墙层</text><text x="135" y="1875" class="num">5–15 cm</text><text x="135" y="1915" class="body">2020｜核心墙厚度约值</text>
+ <rect x="135" y="1950" width="420" height="55" rx="8" fill="#C39A6C"/><rect x="135" y="1950" width="420" height="55" rx="8" fill="url(#soil)"/>
+ <rect x="650" y="1760" width="500" height="300" rx="22" fill="#F8F5EC" stroke="#D2C9B8" stroke-width="2"/>
+ <text x="685" y="1815" class="label">扶壁墙层</text><text x="685" y="1875" class="num">约 2 cm</text><text x="685" y="1915" class="body">2020｜buttress 墙厚度约值</text>
+ <rect x="685" y="1950" width="420" height="55" rx="8" fill="#B58A5E"/><rect x="685" y="1950" width="420" height="55" rx="8" fill="url(#porous)"/>
+ <rect x="1200" y="1760" width="500" height="300" rx="22" fill="#F8F5EC" stroke="#D2C9B8" stroke-width="2"/>
+ <text x="1235" y="1815" class="label">表面坑洞处有效屏障</text><text x="1235" y="1875" class="num">约 5 mm</text><text x="1235" y="1915" class="body">2020｜局部观察值，不是整体墙厚</text>
+ <rect x="1235" y="1950" width="420" height="55" rx="8" fill="#C6A77F"/><path d="M1235 1977H1655" stroke="#F5E9D5" stroke-width="8" stroke-dasharray="8 14"/>
+</g>
+<rect x="100" y="2090" width="770" height="235" rx="22" fill="#E7E0D2"/>
+<text x="140" y="2145" class="label">墙体孔隙率</text><text x="140" y="2215" class="num">37–47%</text><text x="140" y="2260" class="body">2015｜墙体材料中的空气体积分数</text>
+<rect x="930" y="2090" width="770" height="235" rx="22" fill="#E7E0D2"/>
+<text x="970" y="2145" class="label">两种研究中的孔径指标</text><text x="970" y="2200" class="num">≈ 5 μm</text><text x="1190" y="2200" class="num">0.53 ± 0.09 mm</text>
+<text x="970" y="2250" class="body">2015 墙体平均微孔径　｜　2020 XCT 平均孔隙尺寸</text>
+<text x="970" y="2285" class="small">不同研究方法与测量对象，不可合并为同一组连续尺度数据。</text>
+
+<!-- airflow -->
+<text x="100" y="2400" class="section">03 / 昼夜通风：方向会反转</text>
+<rect x="100" y="2440" width="770" height="115" rx="18" fill="#E0EAE2"/>
+<text x="135" y="2485" class="label">白天 / DAY</text><text x="135" y="2525" class="body">表面导管气流上行　·　中央烟囱气流下行</text>
+<path d="M710 2525V2470" stroke="#397B72" stroke-width="7" marker-end="url(#arrow)"/>
+<rect x="930" y="2440" width="770" height="115" rx="18" fill="#E1E8ED"/>
+<text x="965" y="2485" class="label">夜晚 / NIGHT</text><text x="965" y="2525" class="body">气流方向反转：表面导管下行　·　中央烟囱上行</text>
+<path d="M1540 2470V2525" stroke="#557B9B" stroke-width="7" marker-end="url(#arrowNight)"/>
+<text x="100" y="2585" class="small">资料来源：S01 King, Ocko &amp; Mahadevan (2015), PNAS；S02 Scientific Reports (2020)。图中剖面为结构关系示意，非精确比例复原。</text>
+</svg>
