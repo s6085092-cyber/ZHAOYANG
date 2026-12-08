@@ -5,4 +5,4 @@ ST-03,结构如何解决问题,structure_pattern,function_primary,Structure to f
 ST-04,白蚁墙体孔隙率范围,metric_name,value_min,Metric to lower bound,Range plot,TER-Q01
 ST-05,白蚁墙体平均孔径,metric_name,value_min,Metric to reported value,Numeric annotation,TER-Q02
 ST-06,白蚁昼夜通风机制,day_night_state,airflow_direction,State to airflow,Two-state process diagram,S01
-ST-07,河狸坝如何影响水文,dam_structure,hydrological_effect,Structure to ecological effect,Before-after schematic,S10 and S11
+ST-07,河狸坝如何影响水文,dam_structure,hydrological_effect,Structure to ecological effect,Before-after schematic,S10
