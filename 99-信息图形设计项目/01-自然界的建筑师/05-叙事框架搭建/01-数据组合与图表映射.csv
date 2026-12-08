@@ -1,0 +1,8 @@
+story_id,question,data_field_a,data_field_b,relationship,visual_form,source_or_status
+ST-01,五类建筑分别是什么,subject_name,structure_type,Name to type,Classification matrix,Curated case dataset
+ST-02,不同建筑使用什么材料,subject_name,material_primary,Case to material,Material icon matrix,Curated case dataset
+ST-03,结构如何解决问题,structure_pattern,function_primary,Structure to function,Annotated structural diagram,Source-backed interpretation
+ST-04,白蚁墙体孔隙率范围,metric_name,value_min,Metric to lower bound,Range plot,TER-Q01
+ST-05,白蚁墙体平均孔径,metric_name,value_min,Metric to reported value,Numeric annotation,TER-Q02
+ST-06,白蚁昼夜通风机制,day_night_state,airflow_direction,State to airflow,Two-state process diagram,S01
+ST-07,河狸坝如何影响水文,dam_structure,hydrological_effect,Structure to ecological effect,Before-after schematic,S10 and S11

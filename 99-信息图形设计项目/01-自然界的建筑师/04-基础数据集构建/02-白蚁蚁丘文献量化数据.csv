@@ -1,0 +1,3 @@
+record_id,subject_name,metric_name,value_min,value_max,unit,measurement_object,study_year,source_id,evidence_note
+TER-Q01,Odontotermes obesus mound,Wall porosity,37,47,%,Mound wall,2015,S01,Reported range in article; not universal
+TER-Q02,Odontotermes obesus mound,Mean pore diameter,5,5,um,Mound wall,2015,S01,Approximate mean reported; not universal

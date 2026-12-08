@@ -1,0 +1,16 @@
+source_id,source_type,title,author_or_publisher,year,doi_or_url,access_date,license_or_access,used_for,verification_status,scope_note
+S01,peer_reviewed_article,Termite mounds harness diurnal temperature oscillations for ventilation,King Ocko Mahadevan,2015,https://doi.org/10.1073/pnas.1423242112,2026-12-08,article_access,termite_airflow,verified,Odontotermes obesus study
+S02,peer_reviewed_article,Bi-layered architecture facilitates high strength and ventilation in nest mounds of fungus-farming termites,Scientific Reports,2020,https://doi.org/10.1038/s41598-020-70058-2,2026-12-08,open_access,termite_material_structure,verified,Odontotermes obesus study
+S03,peer_reviewed_article,Morphogenesis of termite mounds,PNAS,2019,https://doi.org/10.1073/pnas.1818759116,2026-12-08,article_access,termite_mound_formation,verified,Model and morphology study
+S04,peer_reviewed_article,Imperfect comb construction reveals the architectural abilities of honeybees,PNAS,2021,https://pmc.ncbi.nlm.nih.gov/articles/PMC8346884/,2026-12-08,open_access,honeycomb_geometry,verified,Honeybee comb under constraints
+S05,peer_reviewed_article,Honeybee combs how circular cells transform into rounded hexagons,PMC,2013,https://pmc.ncbi.nlm.nih.gov/articles/PMC3730681/,2026-12-08,open_access,honeycomb_shape,verified,Cell formation process
+S06,peer_reviewed_article,Spider orb webs rely on radial threads to absorb prey kinetic energy,Journal of the Royal Society Interface,2012,https://pmc.ncbi.nlm.nih.gov/articles/PMC3385755/,2026-12-08,open_access,spider_web_mechanics,verified,Orb-web study
+S07,peer_reviewed_article,Construction patterns of birds nests provide insight into nest-building behaviours,PMC,2017,https://pmc.ncbi.nlm.nih.gov/articles/PMC5333539/,2026-12-08,open_access,bird_nest_materials,verified,Bullfinch nest study
+S08,peer_reviewed_article,Design principles of biologically fabricated avian nests,Scientific Reports,2019,https://www.nature.com/articles/s41598-019-41245-7,2026-12-08,open_access,bird_nest_structure,verified,Swiftlet nest study
+S09,peer_reviewed_review,The design and function of birds nests,Ecology and Evolution,2014,https://doi.org/10.1002/ece3.1054,2026-12-08,open_access,bird_nest_function,verified,Review
+S10,peer_reviewed_review,Beaver Natures ecosystem engineers,WIREs Water,2020,https://doi.org/10.1002/wat2.1494,2026-12-08,article_access,beaver_ecosystem_engineering,verified,Review
+S11,peer_reviewed_review,Dam builders and their works,Earth-Science Reviews,2021,https://doi.org/10.1016/j.earscirev.2021.103623,2026-12-08,open_access,beaver_hydrology,verified,Review
+S12,public_database,GBIF,Global Biodiversity Information Facility,ongoing,https://www.gbif.org/,2026-12-08,terms_apply,taxonomy_and_occurrences,available,Not a nest structure dataset
+S13,public_dataset,Nest traits for the worlds birds,Global Ecology and Biogeography,2023,https://onlinelibrary.wiley.com/doi/10.1111/geb.13783,2026-12-08,supplement_to_check,bird_nest_types,available,Check supplement and uncertainty
+S14,image_repository,Wikimedia Commons,Wikimedia Foundation,ongoing,https://commons.wikimedia.org/,2026-12-08,file_specific_license,image_reference,available,Check each file
+S15,citizen_science,iNaturalist,iNaturalist,ongoing,https://www.inaturalist.org/,2026-12-08,record_specific_license,image_reference,available,Check ID and license

@@ -1,0 +1,6 @@
+case_id,animal_group,subject_name,structure_type,material_primary,structure_pattern,function_primary,habitat_context,source_id,evidence_level
+BEE-01,Insect,Honeybee comb,Comb,Wax,Repeated cells,Storage and brood,Tree cavity or managed hive,S04,C
+SPI-01,Arachnid,Orb-weaver web,Orb web,Spider silk,Radial and spiral network,Prey interception,Airspace between supports,S06,A
+BIR-01,Bird,Bullfinch nest,Cup nest,Plant materials,Layered material zones,Support eggs and nestlings,Vegetation,S07,A
+TER-01,Insect,Odontotermes obesus mound,Mound,Clay-rich soil granules,Bi-layered core and porous shell,Gas exchange and microclimate support,Soil surface,S01;S02,A
+BEA-01,Mammal,Beaver dam,Beaver dam,Wood and sediment,Accumulated barrier across watercourse,Water retention and habitat modification,Stream or river corridor,S10;S11,C
