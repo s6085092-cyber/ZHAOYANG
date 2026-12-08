@@ -1,3 +1,8 @@
-record_id,subject_name,metric_name,value_min,value_max,unit,measurement_object,study_year,source_id,evidence_note
-TER-Q01,Odontotermes obesus mound,Wall porosity,37,47,%,Mound wall,2015,S01,Reported range in article; not universal
-TER-Q02,Odontotermes obesus mound,Mean pore diameter,5,5,um,Mound wall,2015,S01,Approximate mean reported; not universal
+record_id,subject_name,metric_name,value_min,value_max,unit,measurement_object,study_year,source_id,method,evidence_note
+TER-Q01,Odontotermes obesus mound,Wall porosity,37,47,%,Mound wall air volume fraction,2015,S01,Reported wall material porosity,Air volume fraction reported in article; not universal
+TER-Q02,Odontotermes obesus mound,Mean wall pore diameter,5,5,um,Mound wall pores,2015,S01,Reported approximate mean,Approximate mean reported in article; distinct from CT pore-size measure in 2020
+TER-Q03,Odontotermes obesus mound,Mean CT pore size,0.53,0.53,mm,Mound core and buttress pore structure,2020,S02,X-ray computed tomography,Article reports 0.53 ± 0.09 mm; value columns store mean only
+TER-Q04,Odontotermes obesus mound,CT pore size standard deviation,0.09,0.09,mm,Mound core and buttress pore structure,2020,S02,X-ray computed tomography,Standard deviation reported with mean 0.53 mm
+TER-Q05,Odontotermes obesus mound,Core wall thickness,5,15,cm,Mound core wall,2020,S02,Supplementary structural measurement,Approximate range reported in article
+TER-Q06,Odontotermes obesus mound,Buttress wall thickness,2,2,cm,Mound buttress wall,2020,S02,Supplementary structural measurement,Approximate value reported in article
+TER-Q07,Odontotermes obesus mound,Effective buttress barrier thickness at pits,5,5,mm,Mound buttress surface pits,2020,S02,Structural observation,Approximate effective barrier at pits; not general wall thickness
